@@ -34,6 +34,8 @@ php artisan serve
 
 Then open <http://127.0.0.1:8000>.
 
+Live site: <https://cgamyanmar.org> (see `deploy/README.md`).
+
 For hot-reloading assets during development:
 
 ```sh

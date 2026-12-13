@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+/* Pyidaungsu is the association's official Myanmar typeface. */
+@font-face {
+    font-family: 'Pyidaungsu';
+    src: url('/fonts/Pyidaungsu-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pyidaungsu';
+    src: url('/fonts/Pyidaungsu-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: 'Pyidaungsu', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
+    --font-serif: 'Pyidaungsu', ui-serif, Georgia, 'Times New Roman', serif;
+
+    /* Association palette: warm gold on deep stone. */
+    --color-brand-50: #fffbeb;
+    --color-brand-100: #fef3c7;
+    --color-brand-200: #fde68a;
+    --color-brand-300: #fcd34d;
+    --color-brand-400: #fbbf24;
+    --color-brand-500: #f59e0b;
+    --color-brand-600: #d97706;
+    --color-brand-700: #b45309;
+    --color-brand-800: #92400e;
+    --color-brand-900: #78350f;
+}
+
+/* Burmese script needs a little more line height and no fake bolding. */
+:lang(my) {
+    line-height: 1.8;
+    word-break: break-word;
+}
+
+:lang(my) .font-serif {
+    font-family: 'Pyidaungsu', serif;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Long-form article body rendered from the CMS. */
+.prose-cga {
+    line-height: 1.85;
+}
+.prose-cga p {
+    margin-block: 1em;
+}
+.prose-cga h2 {
+    margin-block: 1.6em 0.6em;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-stone-900);
+}
+.prose-cga h3 {
+    margin-block: 1.4em 0.5em;
+    font-size: 1.075rem;
+    font-weight: 600;
+    color: var(--color-stone-900);
+}
+.prose-cga ul,
+.prose-cga ol {
+    margin-block: 1em;
+    padding-inline-start: 1.5em;
+}
+.prose-cga ul {
+    list-style: disc;
+}
+.prose-cga ol {
+    list-style: decimal;
+}
+.prose-cga li {
+    margin-block: 0.35em;
+}
+.prose-cga a {
+    color: var(--color-brand-700);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.prose-cga blockquote {
+    margin-block: 1.2em;
+    border-inline-start: 3px solid var(--color-brand-400);
+    padding-inline-start: 1em;
+    color: var(--color-stone-600);
+    font-style: italic;
+}
